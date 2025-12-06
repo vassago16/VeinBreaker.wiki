@@ -1,5 +1,4 @@
 ---
-<details><summary>🗡 Martial Path</summary>
 
 ## <details><summary>🗡 T1</summary>
 
