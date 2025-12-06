@@ -1,6 +1,6 @@
 # ☀ Faith Path
 
-<details><summary>☀ Faith Path</summary>
+
 
 ## <details><summary>☀ T1</summary>
 
