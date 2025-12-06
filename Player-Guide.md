@@ -148,7 +148,21 @@ Weapons define how you strike. Damage is simple — roll the weapon’s dice. Co
 
 ## 🩸 6. Resolve Techniques Summary (Player Quick Reference)
 
-Resolve = RP. Gained when striking, critting, parrying, or breaking Guard/Armor/Ward. Spent to use **Universal Combat Techniques** gained through progression.
+<html>
+<body>
+<!--StartFragment--><h3 data-pm-slice="1 1 []"><span>🔥 Chain Interrupt Scaling (NEW – Percentage Based)</span></h3><p><span>Chains grow more dangerous as they extend. Each additional action beyond the first has a rising risk the </span><strong><span>enemy attempts to interrupt.</span></strong></p><p><span>Use this standard curve unless an enemy has a unique rule:</span></p>
+Chain Link (Action #) | Interrupt Chance
+-- | --
+1st Action | 0% – Safe opener
+2nd Action | 10% chance
+3rd Action | 20% chance
+4th Action | 35% chance
+5th+ Action | 50%+ per action (GM may escalate for tension)
+
+<p><strong><span>If the interrupt triggers, roll enemy contest (Parry/Block/Dodge) to confirm break.</span></strong></p><ul data-spread="false"><li><p><span>On success: </span><strong><span>Chain Breaks</span></strong><span> → lost unspent Pool/RP</span></p></li><li><p><span>On failure: chain continues </span><strong><span>but next link gains +10% interruption chance</span></strong></p></li></ul><blockquote><p><em><span>Short chains are safe. Long chains are thrilling and risky.</span></em><span>
+(Player Quick Reference)</span></p></blockquote><p><span>Resolve = RP. Gained when striking, critting, parrying, or breaking Guard/Armor/Ward. Spent to use </span><strong><span>Universal</span></strong></p><!--EndFragment-->
+</body>
+</html>
 
 **Tier I Examples**
 
@@ -200,18 +214,141 @@ At 0 HP, make a **Death Roll**:
 
 ---
 
+
 ## ⚡ 8. Quick Reference
 
-**Combat Flow**: Attack → Chain → Spend Pool/Resolve → Finish.
+Chain Break Summary
 
-**Costs**:
+Chain Ends If:
+• Player takes damage
+• Enemy parries/blocks/dodges
+• Enemy reaction triggers
+• Special Guard/Poise defense breaks chain
+Penalty: Chain ends—unspent costs lost
 
-- Basic Attack = Free
-- Ability = 2–5 Pool
-- Technique = RP
-- Finisher = RP + Pool
 
-**Resolve Gain**: +1 RP hit/crit/kill | +1 break | −1 hit | reset after fight
 
-This ends core import.
+Combat Flow: Attack → Chain → Spend Pool/Resolve → Finish.
+
+Costs:
+
+Basic Attack = Free
+
+Ability = 2–5 Pool
+
+Technique = RP
+
+Finisher = RP + Pool
+
+Resolve Gain: +1 RP hit/crit/kill | +1 break | −1 hit | reset after fight
+
+
+
+📄 9. Character Sheet Templates
+
+9.1 Clean Edition — Printable Character Sheet
+
+# 🩸 Veinbreaker Character Sheet — Clean Edition
+
+## Character Info
+Name: _______________________________
+Background: __________________________
+Appearance/Notes: ____________________
+Tier: ___   XP: ___/___   CP Remaining: ___
+
+## Attributes
+STR ___   DEX ___   INT ___   WIS ___   CHA ___
+(Max 18, Min 8 — 1 CP = +1 Stat)
+
+## Pools & HP
+Martial (STR+CON)/2: ___     HP Max: ___   Current HP: ___
+Mana (INT+WIS)/2: ___
+Spirit (WIS+CHA)/2: ___       Resolve (RP): ___
+Shadow (DEX+INT)/2: ___
+
+---
+## Abilities (Core Powers)
+| Tier | Ability Name | Cost | Cooldown | Effect Summary | Notes |
+|-----|--------------|------|----------|----------------|-------|
+|     |              |      |          |                |       |
+|     |              |      |          |                |       |
+|     |              |      |          |                |       |
+|     |              |      |          |                |       |
+
+## Techniques (Resolve Arts)
+| Tier | Technique Name | RP Cost | Additional Pool | Effect Summary | Notes |
+|-----|----------------|--------|-----------------|----------------|-------|
+|     |                |        |                 |                |       |
+|     |                |        |                 |                |       |
+|     |                |        |                 |                |       |
+
+---
+## Weapons
+Weapon 1: __________________  Damage: __________
+Weapon 2: __________________  Damage: __________
+Traits/Notes: ________________________________________
+
+## Inventory
+_____________________________________
+_____________________________________
+_____________________________________
+
+## Conditions / Notes
+_____________________________________
+_____________________________________
+_____________________________________
+
+9.2 Gothic Edition — Veinbreaker Ledger
+
+# 🩸 Veinbreaker — Character Ledger of Blood & Resolve
+### *Record of the Hunter's Wounds, Chains, and Art*
+
+## 🧬 Identity
+Name: __________________________
+Background: _____________________
+Scar/Look: ______________________
+Tier: ___   XP: ___/___   CP: ___
+
+## ⚔ Attributes
+STR: ___  DEX: ___  INT: ___  WIS: ___  CHA: ___
+
+## 🩸 Vital & Pools
+HP Max: ___  |  Current: ___
+Martial (STR+CON)/2: ___
+Mana (INT+WIS)/2: ___
+Spirit (WIS+CHA)/2: ___
+Shadow (DEX+INT)/2: ___
+Resolve (RP): ______ (Marks: ☑☑☐☐☐☐☐)
+
+---
+## 🔥 Abilities — Powers Etched in Flesh
+| Tier | Name | Cost | Cooldown | Effect | Notes |
+|-----|------|------|----------|--------|-------|
+|     |      |      |          |        |       |
+|     |      |      |          |        |       |
+|     |      |      |          |        |       |
+
+## 🩸 Techniques — Resolve Arts
+| Tier | Name | RP | Pool Mix | Execution | Notes |
+|-----|------|----|----------|-----------|-------|
+|     |      |    |          |           |       |
+|     |      |    |          |           |       |
+|     |      |    |          |           |       |
+
+---
+## 🗡 Weapons of Vengeance
+Weapon: ____________________  Dmg: ______
+Weapon: ____________________  Dmg: ______
+Runes/Traits: ______________________________________
+
+## ☠ Wounds & Afflictions
+Bleed | Burn | Poison | Rot | Hex
+________________________________________
+________________________________________
+
+## 🎒 Spoils & Relics
+________________________________________
+________________________________________
+________________________________________
+
 
