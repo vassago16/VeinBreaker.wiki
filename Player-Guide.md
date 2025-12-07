@@ -1,5 +1,5 @@
 ---
-# ** VEINBREAKER **
+# VEINBREAKER 
 
 ---
 > **You are not chosen. You are taken.**
