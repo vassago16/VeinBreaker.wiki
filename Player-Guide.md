@@ -1,72 +1,38 @@
----
-# VEINBREAKER 
+# 🩸 VEINBREAKER
 
----
-> **You are not chosen. You are taken.**
->
-> One moment, you were in the world you knew — screens, streetlights, heartbeat mundane.
-> The next, you were *somewhere else.* Stone breathing like muscle. Doors shrinking like pupils.
-> A whisper in the dark said your name.
->
-> *Welcome, Veinbreaker.*
->
-> The Dungeon saw your life. Your fears. Your regrets. And it smiled.
+### *You are not chosen. You are taken.*
 
----
+One moment, you were in the world you knew — screens, streetlights, heartbeat mundane. The next, you were somewhere else. Stone breathing like muscle. Doors shrinking like pupils. A whisper in the dark said your name.
 
-### 🌑 *This place is alive.*
-It watches you.
-It learns you.
-It wants to see what you’ll do when cornered — when blood hits stone — when resolve burns hotter than fear.
+**Welcome, Veinbreaker.**
 
-You don’t play a survivor.
-You play a **fighter who learns the rules of reality and weaponizes them.**
+The Dungeon saw your life. Your fears. Your regrets. And it smiled.
 
-Break patterns.
-Break chains.
-Break the Dungeon before it breaks you.
+🌑 **This place is alive.** It watches you. It learns you. It wants to see what you’ll do when cornered — when blood hits stone — when resolve burns hotter than fear.
 
----
+You don’t play a survivor. You play a fighter who weaponizes knowledge. Break patterns. Break chains. Break the Dungeon before it breaks you.
 
-### 🩸 *The Rules Here Are Made To Be Broken*
+🩸 **The Rules Here Are Made To Be Broken**
+
 - Free attacks fuel aggression
 - Abilities bend combat
-- **Resolve is the spark that ignites carnage**
-- Chain strikes until your courage — or luck — runs out
-- Bleed foes, stagger beasts, **execute monsters in style**
+- Resolve ignites carnage
+- Chains chase glory and disaster
+- Execution is power — and debt
+- You aren’t waiting for your turn — **you take it**
 
-You’re not waiting for your turn.
-**You’re taking it.**
+🔥 **A Game That Knows You Are Playing** The Dungeon remembers Earth — stories, UI logic, skill checks. It knows you came from a world where rules meant safety. Here, rules are weapons.
 
----
+**Meta isn’t cheating. Meta is survival. Meta is power.**
 
-### 🔥 A World That Knows You Are Playing
-The Dungeon speaks in glitched dreams and warped memory.
-It knows you came from somewhere else — where games had rules.
-Now *you can use them.*
+🛑 **But power has teeth.** Every chain tempts. Every win stains. Blood Marks whisper your name louder each time. Live long enough, and the Dungeon will notice. Live longer, and the Dungeon may want you.
 
-Meta is not cheating.
-Meta is survival.
-Meta is power.
+📍 **Your Story Begins With One Step Down.** One door. One room. One enemy. One heartbeat deciding whether you rise — **or feed the walls.**
 
 ---
 
-### 🛑 *But power has teeth.*
-Every chain lengthens risk.
-Every drop of Resolve burns.
-Every victory changes you.
+# 🧭 Player Guide 
 
-Die, and your story stains the walls.
-Live long enough, and the walls will tremble.
-
----
-
-### 📍 Your Story Begins With One Step Down.
-One bloody room.
-One enemy that tests your will.
-One moment that decides whether you rise…
-
-**…or become meat for the Dungeon.**
 # 🩸 Veinbreaker — Player Guide
 
 ### *A Game of Resolve, Blood & Broken Chains*
@@ -103,33 +69,47 @@ Welcome to **Veinbreaker**  — a fast, stylish, lethal fantasy system where com
 
 ## 🧬 3. Character Creation
 
-**Starting CP:** 27 **Stats:** All attributes begin at 8 (min 8, max 18). **1 CP = +1 Stat.** Invest freely to build martial bruisers, glass-cannon mages, agile rogues, or hybrids.
+**Starting ⟟:** 27 **Stats:** All attributes begin at 8 (min 8, max 18). **1 ⟟ (****Veinscore)**** = +1 Stat.** Invest freely to build martial bruisers, glass-cannon mages, agile rogues, or hybrids.
 
 ### Pools
 
 Used to power **Abilities**, not Techniques.
 
-- **Martial = (STR + CON) / 2**
-- **Magic = (INT + WIS) / 2**
-- **Faith = (WIS + CHA) / 2**
-- **Stealth = (DEX + INT) / 2**
+- **Martial = highest of STR or CON ÷ 2**
+- **Magic = highest of INT or WIS ÷ 2**
+- **Faith = highest of WIS or CHA ÷ 2**
+- **Shadow= highest of DEX or INT ÷ 2**
 - **Resolve (RP):** separate universal pool, fuels Techniques only.
 
 ### HP
+
+### ❤️ Regeneration (Per Round)
+
+**Resources regenerate automatically every round.**
+
+| Resource                                    | Formula                                                                 |
+| ------------------------------------------- | ----------------------------------------------------------------------- |
+| **HP**                                      | `1 + (CON-10) ÷ 2` per round *(min 1)*                                  |
+| **Martial / Magic / Faith / Stealth Pools** | `1 + (Relevant Stat-10) ÷ 2` per round *(min 1)*                        |
+| **Resolve (RP)**                            | **1 per round baseline** +1 on **Crit / Parry / Execute / Guard break** |
+
+> *You get back up. The dungeon expects you to.*
+
+
 
 **HP = CON + Tier bonuses** (Tier 1 characters start with base CON + any class/background HP bonuses.)
 
 ### Ability Purchase
 
-Abilities are purchased with CP during creation or level-ups. **CP may be spent to buy Abilities at any time**, assuming prerequisites.
+Abilities are purchased with ⟟ during creation or level-ups. **⟟ may be spent to buy Abilities/Techniques at Safe Rooms**, assuming prerequisites.
 
 ### Character Creation Steps
 
-1. Choose Background
-2. Allocate Stats using CP
+1. Choose&#x20;
+2. Allocate Stats using ⟟
 3. Calculate Pools (above)
 4. Determine HP
-5. Buy Abilities/Techniques using CP
+5. Buy additional Abilities/Techniques using remaining ⟟ or keep it.
 6. Gear Up & Play
 
 ### Attribute Notes
@@ -140,13 +120,20 @@ Abilities are purchased with CP during creation or level-ups. **CP may be spent 
 - WIS = Spirit, perception & healing potential
 - CHA = Presence, intimidation, resolve
 
-### Pool Calculation
+### Pool Summary (Updated)
 
-- **Martial Pool = (STR + CON) / 2**
-- **Mana Pool = (INT + WIS) / 2**
-- **Spirit Pool = (WIS + CHA) / 2**
-- **Shadow Pool = (DEX + INT) / 2**
-- \*\*Resolve Pool **Resolve Pool (RP)** = 3 + 1 per 5 points of highest Mental stat
+**Pools are based on your highest related stat.**
+
+| Pool Type   | Uses Highest of | Formula  |
+| ----------- | --------------- | -------- |
+| **Martial** | STR or CON      | Stat ÷ 2 |
+| **Magic**   | INT or WIS      | Stat ÷ 2 |
+| **Faith**   | WIS or CHA      | Stat ÷ 2 |
+| **Stealth** | DEX or INT      | Stat ÷ 2 |
+
+**Resolve Pool (RP):** separate, universal — fuels Techniques.
+
+**Resolve Pool (RP)** = 3 + 1 per 5 points of highest Mental stat
 
 ---
 
@@ -191,6 +178,83 @@ Resolve Techniques may chain into Abilities and vice‑versa. Basic attacks are 
 
 ## 🗡 5. Weapons & Combat Actions
 
+# 🩸 COMBAT RHYTHM SYSTEM (FINALIZED)
+
+Combat uses **roll‑once chains**. One d20 roll begins a combo; each subsequent link applies penalties or bonuses based on actions taken.
+
+### Attack Roll
+```
+Attack Roll = d20 + Stat vs Enemy Defense
+```
+If successful → hit.
+If missed → **chain continues**, but penalty adjusts (see below).
+
+---
+### 📌 Chain Penalty Core Rules
+- Start each chain at **0 penalty**.
+- Each action modifies the penalty.
+- A **miss halves current penalty (rounded up)** instead of ending the chain.
+- Chains only break when **interrupt triggers & contest is lost**.
+
+| Action Type | Penalty Change | Notes |
+|---|---|---|
+| **Light Attack** | ‑1 | Safe combo filler |
+| **Flurry** | 0 | many small hits |
+| **Ability** | ‑2 default | varies by tier |
+| **Heavy Attack** | ‑3 | big finisher, risky early |
+| **Movement** | Half penalty **or ‑2 (whichever best)** | If new penalty ≥0 → next hit gets **+1** |
+| **Parry / Brace** | Next hit ignores penalty | defensive tempo tool |
+| **Counter** | On success → penalty resets to 0 | high‑skill punish |
+
+> **Resolve Timing – Option R4 (Chosen)**
+- RP spend must be **declared before a link resolves**.
+- After a miss, RP spend is allowed at **+1 extra RP cost**.
+- RP may also be spent to continue chain **after an interrupt break**.
+
+---
+### 🔥 Resolve Spend Menu
+| RP Cost | Effect |
+|---|---|
+| **1 RP** | Reduce current penalty by 1 |
+| **2 RP** | +2 to this or next attack link |
+| **3 RP** | Ignore penalty on one link |
+| **4 RP** | Prevent interrupt roll for one link |
+| **5 RP** | Continue chain after break (hero moment) |
+
+> *Resolve = clutch resource. Greed extends combos—until it kills you.*
+
+---
+### ⚔ Example Combo (Demonstrating Miss Recovery + Movement + RP)
+Player rolls **17** to start chain.
+```
+Attack (Light): 17-0 = 17 Hit
+Attack (Heavy): 17-3 = 14 Hit
+Attack (Heavy): 17-6 = 11 Miss → penalty halves to -3
+Movement Dash: halves -3 → -2 OR reduces to +1 (next hit +1)
+Attack (Heavy +1): comes out at 17-2+1 = 16 Hit
+EXECUTE Finisher
+```
+Flow = **Hit → Hit → Miss → Dash → Hit → Execute**
+
+This is the intended gameplay feel.
+
+---
+
+### 📌 Enemy Interruption & Chainbreak Rules
+
+**Chains are powerful, so enemies can disrupt them under the right conditions.** These rules add tension, counterplay, and tactical depth.
+
+#### 🔥 A Chain is Broken if:
+
+- **The player takes damage during the chain.** *(Most common)*
+- **Enemy wins a Parry/Block/Dodge contest.**
+- **Enemy uses a Reaction that disrupts flow.**
+- **Special enemies with Guard/Poise trigger a chain break.**
+
+**Penalty:** The chain ends immediately. Any resources spent on *unresolved* links are lost.
+
+---
+
 Weapons define how you strike. Damage is simple — roll the weapon’s dice. Combat rotates around **Basic Attacks (free)**, **Abilities (Pool)**, and **Techniques (Resolve)**.
 
 ### Weapon Types
@@ -213,23 +277,32 @@ Weapons define how you strike. Damage is simple — roll the weapon’s dice. Co
 
 ---
 
-## 🩸 6. Resolve Techniques Summary (Player Quick Reference)
+## 🩸 6. Resolve Techniques Summary
 
-<html>
-<body>
-<!--StartFragment--><h3 data-pm-slice="1 1 []"><span>🔥 Chain Interrupt Scaling (NEW – Percentage Based)</span></h3><p><span>Chains grow more dangerous as they extend. Each additional action beyond the first has a rising risk the </span><strong><span>enemy attempts to interrupt.</span></strong></p><p><span>Use this standard curve unless an enemy has a unique rule:</span></p>
-Chain Link (Action #) | Interrupt Chance
--- | --
-1st Action | 0% – Safe opener
-2nd Action | 10% chance
-3rd Action | 20% chance
-4th Action | 35% chance
-5th+ Action | 50%+ per action (GM may escalate for tension)
+---
 
-<p><strong><span>If the interrupt triggers, roll enemy contest (Parry/Block/Dodge) to confirm break.</span></strong></p><ul data-spread="false"><li><p><span>On success: </span><strong><span>Chain Breaks</span></strong><span> → lost unspent Pool/RP</span></p></li><li><p><span>On failure: chain continues </span><strong><span>but next link gains +10% interruption chance</span></strong></p></li></ul><blockquote><p><em><span>Short chains are safe. Long chains are thrilling and risky.</span></em><span>
-(Player Quick Reference)</span></p></blockquote><p><span>Resolve = RP. Gained when striking, critting, parrying, or breaking Guard/Armor/Ward. Spent to use </span><strong><span>Universal</span></strong></p><!--EndFragment-->
-</body>
-</html>
+### 🔥 Chain Interrupt Scaling (NEW – Percentage Based)
+
+Chains grow more dangerous as they extend. Each additional action beyond the first has a rising risk the **enemy attempts to interrupt.**
+
+Use this standard curve unless an enemy has a unique rule:
+
+| Chain Link (Action #) | Interrupt Chance                                  |
+| --------------------- | ------------------------------------------------- |
+| 1st Action            | **0%** – Safe opener                              |
+| 2nd Action            | **10%** chance                                    |
+| 3rd Action            | **20%** chance                                    |
+| 4th Action            | **35%** chance                                    |
+| 5th+ Action           | **50%+** per action (GM may escalate for tension) |
+
+**If the interrupt triggers, roll enemy contest (Parry/Block/Dodge) to confirm break.**
+
+- On success: **Chain Breaks** → lost unspent Pool/RP
+- On failure: chain continues **but next link gains +10% interruption chance**
+
+> *Short chains are safe. Long chains are thrilling and risky.* (Player Quick Reference)
+
+Resolve = RP. Gained when striking, critting, parrying, or breaking Guard/Armor/Ward. Spent to use **Universal Combat Techniques** gained through progression.
 
 **Tier I Examples**
 
@@ -246,12 +319,172 @@ Chain Link (Action #) | Interrupt Chance
 - **Ignite Blood** – Apply Burn
 - **Sever Thread** – Crit on <50% HP
 
-**Tier IV Finishers**
+
+
+### 🔥 6.3 Enemy Behavior & Chain Response Types (DMG)
+
+Not all enemies interrupt chains in the same way. Assign **Temperament Tags** to quickly define how they behave under pressure.
+
+| Enemy Archetype      | Interruption Behavior                       | Weakness              | Favored Counterplay                        |
+| -------------------- | ------------------------------------------- | --------------------- | ------------------------------------------ |
+| **Shield Warden**    | Early blocks & parries break chains         | Guard Break abilities | Resolve Techniques, Shatter, Heavy Attacks |
+| **Blood Beast**      | Interrupt chance grows when enraged         | Fire, Bleed           | Hit hard early, avoid long chains          |
+| **Hex Witch**        | Breaks chains using curses instead of parry | Resolve Purge         | Magic Clash, Silence, Burst Damage         |
+| **Execution Knight** | Riposte on failed chain attempt             | Ranged engagement     | Stagger Window, Crit Builds                |
+| **Ambush Rogue**     | Dodges to break chains after link 2+        | Area denial           | Reveal/mark abilities                      |
+| **Undying Husk**     | Very low interrupt, high HP                 | Fire/Holy             | Sustain chains for big payoff              |
+| **Spectral Horror**  | Chains break if player hesitates            | Light/Spirit          | Force tempo, RP spending                   |
+
+---
+
+Additional Variants from Optional Flavor Modules:
+
+- **Aggro Pressure Scaling:** +10% interrupt if PC dealt >CON dmg this turn
+
+- **Pattern Reading:** Repeating same ability adds +5–15% interrupt
+
+- **Combo Rhythm Advantage:** Alternating pools reduces chance by -10%
+
+- **Stagger Window:** Crit → 0% interrupt next link
+
+- **Resolve Override:** Spend 1–3 RP to ignore break \*\*
 
 - **Chainbreaker Execution** – Massive finisher vs broken foes
+
 - **Black Veil Guillotine** – Teleport & auto‑crit on kill
 
 (Full cards listed in Combat Document)
+
+---
+
+---
+
+# 🩸 Blood Mark Removal & Purge Rituals (A)
+
+*Stains are easy to gain — hard to wash — harder to forget.*
+
+| Method                       | Removes   | Cost                              | Notes                             |
+| ---------------------------- | --------- | --------------------------------- | --------------------------------- |
+| **Purging Salt**             | 1 Mark    | Lose **1 Max HP** *or* **5⟟**     | Quick fix, leaves scars           |
+| **Moonwater Bloom**          | 2 Marks   | Rare consumable                   | Causes visions                    |
+| **Wick of Sinners (Ritual)** | 1d2 Marks | Lose **1 Ability/Technique slot** | Slot can be rebought later with ⟟ |
+| **Confessional Knife**       | 1 Mark    | Take **10% Max HP TRUE**          | Next Execute grants **+2⟟**       |
+| **Vein Altar**               | 1–3 Marks | Spend **⟟ = Marks × 8**           | Painful — the Dungeon drinks      |
+
+---
+
+# 🛡 Safe Room Variants (G)
+
+Not all sanctuaries are equal — some cleanse, others corrupt.
+
+| Safe Room           | Effect                        | Cost/Drawback               |
+| ------------------- | ----------------------------- | --------------------------- |
+| **Vein Altar**      | Spend ⟟ → XP/Level            | None                        |
+| **Bloom Shrine**    | Remove **1 Blood Mark**       | Sacrifice item/technique    |
+| **Furnace Chapel**  | Upgrade weapon/ability        | Gain **1 Blood Mark**       |
+| **Stillwater Cell** | Restore HP + Pools + Resolve  | Cannot level here           |
+| **Memory Hall**     | Retrieve lost ⟟ on corpse run | Fight your Shade            |
+| **Silent Nursery**  | **+1 Resolve** next delve     | Lose **10% Max HP** for run |
+| **Rib Vault**       | Gain mutation boon            | No drawback… *this time.*   |
+
+---
+
+# 🩸 Dungeon Hunter — The Returned (B)
+
+A former delver, consumed by Marks. Never truly dies.
+
+**Spawns when:** Any PC reaches 4+ Marks OR party total ≥10.
+
+| Attribute | Value                                      |
+| --------- | ------------------------------------------ |
+| HP        | Undying — collapses, returns later         |
+| Damage    | 2d10 brutal                                |
+| Speed     | Acts every round / teleports between rooms |
+| Weakness  | Holy Sigils, Seal Rites, Safe Rooms        |
+
+**Phases:** Arrival → Pursuit → Pressure → Collapse → Return
+
+**Collapse Drops (choose one):**
+
+- **Clean Remnant:** Remove 1 Mark
+- **Corrupt Remnant:** +1 Ability & +1 Mark
+- **Echo Remnant:** Copy one Hunter action once per rest
+
+> *You cannot kill what the dungeon loves.*
+
+---
+
+# 🗡 Execution Techniques (E)
+
+Resolve-powered finishers for style combat.
+
+**Tier I**
+
+- **Vein Snap:** Execution refunds +1 RP
+- **Clean Cut:** On Execute, heal 10% HP
+
+**Tier II**
+
+- **Headsman’s Wake:** Execute deals AoE Bleed
+- **Chain Claim:** Once/fight, Execute **does not end chain**
+
+**Tier III**
+
+- **Red Feast:** Execute grants +1 temp RP for 2 rounds
+- **Final Rhythm:** If Execute ends fight, +1 ⟟ bonus
+
+**Tier IV**
+
+- **Execution Engine:** Once/rest Execute two targets
+- **Third Cut:** Execute restores 1 Ability cooldown
+
+**Tier V (NG+)**
+
+- **God Eater:** Execute removes boss phase
+- **Blood Crown:** Execute grants +1 ⟟ & removes 1 Mark (1/session)
+
+---
+
+# 🩸 Boss Execution Variants (F)
+
+At final phase or stun threshold choose one:
+
+- **Decapitate Phase:** Remove bar fully
+- **Siphon Heart:** Party heals 20% HP
+- **Soul Rend:** Gain 4–8 ⟟
+- **Bind the Beast:** Unlock special loot
+- **Eat the Remnant:** Mutation or dark power
+
+> *Bosses do not fall. They are claimed.*
+
+---
+
+# 📈 Veinscore → Level & Tier Progression (XP Tables) (Re‑Inserted)
+
+Level by spending ⟟ at Safe Rooms. Hoarded ⟟ is lost on death. **Unspent ⟟ carried into a Tier unlock is DOUBLED**, rewarding risk and greed.
+
+| Level | Total ⟟ Spent | Reward                                     |
+| ----- | ------------- | ------------------------------------------ |
+| 1     | Start         | Tier I, Begin Run                          |
+| 2     | 6             | +1 Stat                                    |
+| 3     | 12            | +1 Stat + **Tier II Challenge Available**  |
+| 4     | 20            | +1 Stat + Ability/Technique                |
+| 5     | 28            | +1 Stat                                    |
+| 6     | 38            | +1 Stat + **Tier III Challenge Available** |
+| 7     | 50            | Signature Slot                             |
+| 8     | 64            | Passive / Mutation                         |
+| 9     | 80            | +1 Stat                                    |
+| 10    | 100           | +1 Stat + **Tier IV Challenge Available**  |
+| 11    | 122           | Major Upgrade                              |
+| 12    | 146           | +1 Stat                                    |
+| 13    | 172           | Perk Slot                                  |
+| 14    | 200           | Ability Mastery                            |
+| 15    | 230           | **Tier V Potential (NG+)**                 |
+| 16    | 262           | +1 Stat                                    |
+| 17    | 296           | Hybrid Talent                              |
+| 18    | 332           | Meta Ability                               |
+| 19    | 370           | +1 Stat                                    |
+| 20    | 410           | Ascendant Path                             |
 
 ---
 
@@ -281,30 +514,18 @@ At 0 HP, make a **Death Roll**:
 
 ---
 
-
 ## ⚡ 8. Quick Reference
 
-Chain Break Summary
+### 🧩 Chainbreak Summary (Quick Insert)
 
-Chain Ends If:
-• Player takes damage
-• Enemy parries/blocks/dodges
-• Enemy reaction triggers
-• Special Guard/Poise defense breaks chain
-Penalty: Chain ends—unspent costs lost
+**Chain Ends If:**
 
+- Player takes damage during chain
+- Enemy Parry/Block/Dodge succeeds
+- Enemy Reaction disrupts flow
+- Guard/Poise triggers break (special enemies)
 
+**Penalty:** Chain stops. Spent Pool/RP for unresolved links is lost.
 
-Combat Flow: Attack → Chain → Spend Pool/Resolve → Finish.
+**Re‑establish tempo:** +1 extra Pool/RP cost to resume chaining.
 
-Costs:
-
-Basic Attack = Free
-
-Ability = 2–5 Pool
-
-Technique = RP
-
-Finisher = RP + Pool
-
-Resolve Gain: +1 RP hit/crit/kill | +1 break | −1 hit | reset after fight
