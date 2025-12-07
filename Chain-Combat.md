@@ -369,17 +369,13 @@ Use for: Cult pairs, bonded golems, twin bosses. Countered by: Focus-fire planni
 | Corruption   | Ranged builds        | Cleanse/support     |
 | Link         | Tactical teams       | Multi-target skills |
 
----
 
-*Next build step: Monster examples, counter abilities, encounter templates.*
-
----
 
 # 🩸 Resolve Pool (RP) — Universal Combat Resource
 
 Resolve represents a fighter's **inner will, aggression, and combat flow**. Unlike Martial/Mana/Spirit/Shadow pools — which fuel *Abilities* — **Resolve fuels Weapon Techniques and Universal Combat Techniques.**
 
-Resolve rewards **offensive play, precision, and mastery**, bringing Devil May Cry / Bloodborne style tempo into combat.
+Resolve rewards **offensive play, precision, and mastery**
 
 ## 🎯 Resolve Function
 
@@ -484,8 +480,7 @@ Tier: 1 | Cost: 3 RP  If you deal damage this turn, **gain +1 RP next turn**.
 
 ---
 
-## Tier 2 Techniques — Bloodborne/DMC Movement & Power
-
+## Tier 2 Techniques —  Movement & Power
 ### 💥 Bloodstep Execution&#x20;
 
 Tier: 2 | Cost: 4 RP  Dash through a target. On hit: **Bleed 2**. If target is **Guard Broken**, deal +1 die.
@@ -577,6 +572,10 @@ Tier: 4 | Cost: 12 RP + 3 Mana  Release a sweeping arc of devastation. **15ft co
 
 # 💀 Build Archetypes Enabled
 
-**Bleed Executioner** – Vein Ripper → Carnage Spiral **Ward Break Mage** – Arcane Disrupt → Arc Blade Cataclysm **Tank Punisher** – Armor Split → Chainbreaker Finisher **Assassin** – Sever Tendons → Black Veil Guillotine **Fire Reaper** – Ignite Blood → Sin‑Eater Cleave
+**Bleed Executioner** – Vein Ripper → Carnage Spiral <br>
+**Ward Break Mage** – Arcane Disrupt → Arc Blade Cataclysm <br>
+**Tank Punisher** – Armor Split → Chainbreaker Finisher <br>
+**Assassin** – Sever Tendons → Black Veil Guillotine <br>
+**Fire Reaper** – Ignite Blood → Sin‑Eater Cleave<br>
 
 ---
