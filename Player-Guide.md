@@ -1,5 +1,72 @@
-# 🧭 Player Guide (Core Rules)
+---
+# **VEINBREAKER **
 
+---
+> **You are not chosen. You are taken.**
+>
+> One moment, you were in the world you knew — screens, streetlights, heartbeat mundane.
+> The next, you were *somewhere else.* Stone breathing like muscle. Doors shrinking like pupils.
+> A whisper in the dark said your name.
+>
+> *Welcome, Veinbreaker.*
+>
+> The Dungeon saw your life. Your fears. Your regrets. And it smiled.
+
+---
+
+### 🌑 *This place is alive.*
+It watches you.
+It learns you.
+It wants to see what you’ll do when cornered — when blood hits stone — when resolve burns hotter than fear.
+
+You don’t play a survivor.
+You play a **fighter who learns the rules of reality and weaponizes them.**
+
+Break patterns.
+Break chains.
+Break the Dungeon before it breaks you.
+
+---
+
+### 🩸 *The Rules Here Are Made To Be Broken*
+- Free attacks fuel aggression
+- Abilities bend combat
+- **Resolve is the spark that ignites carnage**
+- Chain strikes until your courage — or luck — runs out
+- Bleed foes, stagger beasts, **execute monsters in style**
+
+You’re not waiting for your turn.
+**You’re taking it.**
+
+---
+
+### 🔥 A World That Knows You Are Playing
+The Dungeon speaks in glitched dreams and warped memory.
+It knows you came from somewhere else — where games had rules.
+Now *you can use them.*
+
+Meta is not cheating.
+Meta is survival.
+Meta is power.
+
+---
+
+### 🛑 *But power has teeth.*
+Every chain lengthens risk.
+Every drop of Resolve burns.
+Every victory changes you.
+
+Die, and your story stains the walls.
+Live long enough, and the walls will tremble.
+
+---
+
+### 📍 Your Story Begins With One Step Down.
+One bloody room.
+One enemy that tests your will.
+One moment that decides whether you rise…
+
+**…or become meat for the Dungeon.**
 # 🩸 Veinbreaker — Player Guide
 
 ### *A Game of Resolve, Blood & Broken Chains*
