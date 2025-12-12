@@ -7,11 +7,12 @@ Your paths into the rules. Expand a section to jump where you need.
 - [[Intro|00-Intro]]
  
 <details>
-
 <summary>Quick Start</summary>
+
 - [[Core Systems Overview|02_core_systems_overview]]
 - [[Attributes & Foundation|03_attributes_and_character_foundation]]
 - [[Character Creation|04_character_creation]]
+
 </details>
 
 <details>
