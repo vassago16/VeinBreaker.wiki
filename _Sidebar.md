@@ -35,6 +35,7 @@ Your paths into the rules. Expand a section to jump where you need.
 <details>
 <summary>GM Codex</summary>
 
+- [[GM Codex|VEINBREAKER-CODEX-GM-Guide-V3]]
 - [[GM Upkeep Checklist|gm-upkeep-checklist]]
 - [[Status Reference|Status-v3]]
 </details>
