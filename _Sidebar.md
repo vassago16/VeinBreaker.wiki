@@ -40,4 +40,5 @@ Your paths into the rules. Expand and jump where you need.
 - [[GM Codex|VEINBREAKER-CODEX-GM-Guide-V3]] 📕
 - [[GM Upkeep Checklist|gm-upkeep-checklist]] 🧾
 - [[Status Reference|Status-v3]] 🩹
+- [[Enemies Tier 1|Tier1Enemy]]
 </details>
