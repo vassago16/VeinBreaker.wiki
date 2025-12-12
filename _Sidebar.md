@@ -32,6 +32,7 @@ Your paths into the rules. Expand and jump where you need.
 - [[Party vs Single Enemy|14_party_vs_single_enemy]] 🛡️👹
 - [[Optional Systems|15_optional_systems]] 🔧
 - [[Player Upkeep Checklist|30-Player-Up-Keep-List]] 📋
+- [[Stone Set|StoneSet]]
 </details>
 
 <details>
