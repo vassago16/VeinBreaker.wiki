@@ -9,7 +9,7 @@ Your paths into the rules. Expand a section to jump where you need.
 - [[Home|Home — start here]]
 - [[kkk|00-Intro]]
 - [[02_core_systems_overview]]
-- [[03_attributes_and_character_foundation|03 — Attributes & Foundation]]
+- [[Attributes & Foundation|03_attributes_and_character_foundation]]
 - [[04_character_creation|04 — Character Creation]]
 </details>
 
