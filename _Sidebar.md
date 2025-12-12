@@ -3,10 +3,11 @@
 Your paths into the rules. Expand a section to jump where you need.
 
 <details>
-<summary>Quick Start</summary>
 
 - [[Home — start here|Home]]
 - [[Intro|00-Intro]]
+
+<summary>Quick Start</summary>
 - [[Core Systems Overview|02_core_systems_overview]]
 - [[Attributes & Foundation|03_attributes_and_character_foundation]]
 - [[Character Creation|04_character_creation]]
