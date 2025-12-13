@@ -4,6 +4,7 @@ Your paths into the rules. Expand and jump where you need.
 
 - [[Home|Home]] &#x1F3E0;
 - [[Intro|00-Intro]] &#x1F513;
+- [[Combat Flow|cflow]]
 
 <details>
 <summary>&#x26A1; Quick Start</summary>
